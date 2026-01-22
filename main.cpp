@@ -5,7 +5,7 @@
 
 int main()                          // C++ programs start by executing the function main
 {
-    std::cout << "Hello, world!\n"; // This line outputs "Hello, world!" 
+    std::cout << "Hello, programming!\nHere we go!"; // This line outputs "Hello, world!" 
     return 0;                       // End of the function. Returns a value 0 (zero) to whoever called it.  
 }
 
